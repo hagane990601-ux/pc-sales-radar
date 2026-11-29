@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T03:58:06+00:00",
+  "checked_at": "2026-11-29T03:05:16+00:00",
   "collection_status": "取得完了",
   "sources_ok": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "name": "東京・北関東 建築計画ニュース",
-      "entries": 77
+      "entries": 78
     }
   ],
   "sources_errors": [],
