@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T03:29:30+00:00",
+  "checked_at": "2026-12-01T10:57:36+00:00",
   "collection_status": "取得完了",
   "sources_ok": [
     {
@@ -8,15 +8,15 @@
     },
     {
       "name": "防衛省 更新情報",
-      "entries": 320
+      "entries": 229
     },
     {
       "name": "東北・新潟 建築計画ニュース",
-      "entries": 75
+      "entries": 76
     },
     {
       "name": "東京・北関東 建築計画ニュース",
-      "entries": 78
+      "entries": 74
     }
   ],
   "sources_errors": [],
