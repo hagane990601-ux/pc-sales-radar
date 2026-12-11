@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-10T10:28:54+00:00",
-  "collection_status": "取得完了",
+  "checked_at": "2026-12-11T11:36:03+00:00",
+  "collection_status": "一部取得失敗",
   "sources_ok": [
     {
       "name": "国土交通省 新着情報",
@@ -8,18 +8,19 @@
     },
     {
       "name": "防衛省 更新情報",
-      "entries": 267
+      "entries": 272
     },
     {
       "name": "東北・新潟 建築計画ニュース",
-      "entries": 75
-    },
-    {
-      "name": "東京・北関東 建築計画ニュース",
-      "entries": 78
+      "entries": 76
     }
   ],
-  "sources_errors": [],
+  "sources_errors": [
+    {
+      "name": "東京・北関東 建築計画ニュース",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "visible": 16,
   "baseline_status": "社内月次PDF照合は未接続。公開RSSの参考候補のみ"
 }
