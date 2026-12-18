@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-17T02:30:31+00:00",
+  "checked_at": "2026-12-18T01:31:43+00:00",
   "collection_status": "取得完了",
   "sources_ok": [
     {
       "name": "国土交通省 新着情報",
-      "entries": 15
+      "entries": 14
     },
     {
       "name": "防衛省 更新情報",
-      "entries": 287
+      "entries": 289
     },
     {
       "name": "東北・新潟 建築計画ニュース",
-      "entries": 76
+      "entries": 75
     },
     {
       "name": "東京・北関東 建築計画ニュース",
@@ -20,6 +20,6 @@
     }
   ],
   "sources_errors": [],
-  "visible": 17,
+  "visible": 18,
   "baseline_status": "社内月次PDF照合は未接続。公開RSSの参考候補のみ"
 }
