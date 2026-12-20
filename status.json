@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T01:23:33+00:00",
+  "checked_at": "2026-12-20T01:03:53+00:00",
   "collection_status": "取得完了",
   "sources_ok": [
     {
@@ -12,11 +12,11 @@
     },
     {
       "name": "東北・新潟 建築計画ニュース",
-      "entries": 76
+      "entries": 77
     },
     {
       "name": "東京・北関東 建築計画ニュース",
-      "entries": 78
+      "entries": 75
     }
   ],
   "sources_errors": [],
