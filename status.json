@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-12-22T03:21:55+00:00",
+  "checked_at": "2026-12-23T02:31:39+00:00",
   "collection_status": "取得完了",
   "sources_ok": [
     {
       "name": "国土交通省 新着情報",
-      "entries": 14
+      "entries": 15
     },
     {
       "name": "防衛省 更新情報",
-      "entries": 301
+      "entries": 304
     },
     {
       "name": "東北・新潟 建築計画ニュース",
-      "entries": 75
+      "entries": 76
     },
     {
       "name": "東京・北関東 建築計画ニュース",
-      "entries": 77
+      "entries": 75
     }
   ],
   "sources_errors": [],
